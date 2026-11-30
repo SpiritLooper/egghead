@@ -43,7 +43,7 @@ spec:
             mountPath: /dev/shm
         env:
           - name: MUSIC_DIR
-            value: /media/music
+            value: /media/musics
           - name: DB_PATH
             value: /data/music_grabber.db
           - name: PUID
