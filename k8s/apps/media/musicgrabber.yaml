@@ -68,6 +68,8 @@ spec:
         service: 8080
         ingress:
           domain: musicgrabber.egghead.infrao.top
+          oidc:
+            secretRef: musicgrabber-oidc-secret
         pvc:
           - name: musicgrabber-data
             localstorage: true
