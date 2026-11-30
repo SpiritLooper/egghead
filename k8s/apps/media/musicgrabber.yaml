@@ -1,0 +1,74 @@
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: musicgrabber
+spec:
+  interval: 10m
+  chart:
+    spec:
+      chart: ./k8s/appchart
+      version: "x.x.x"
+      sourceRef:
+        kind: GitRepository
+        name: flux-system
+        namespace: flux-system
+      interval: 10m
+  values:
+    apps:
+      - name: musicgrabber
+        image: g33kphr33k/musicgrabber:4.6.1
+        excludeShipLogs: true
+        containerSpec:
+          readinessProbe:
+            httpGet:
+              port: 8080
+          securityContext:
+            runAsUser: 1000
+            runAsGroup: 1000
+          resources:
+            limits:
+              cpu: 500m
+              memory: 1000Mi
+            requests:
+              cpu: 50m
+              memory: 500Mi
+        volumeMounts:
+          - mountPath: /data
+            name: musicgrabber-data
+          - mountPath: /media
+            name: media
+            readOnly: false
+          - name: shm
+            mountPath: /dev/shm
+        env:
+          - name: MUSIC_DIR
+            value: /music
+          - name: DB_PATH
+            value: /data/music_grabber.db
+          - name: PUID
+            value: "1000"
+          - name: PGID
+            value: "1000"
+          - name: TRUSTED_PROXIES
+            value: "10.42.0.0/16,10.43.0.0/16"
+          - name: TZ
+            value: Europe/Paris
+        volumes:
+          - name: musicgrabber-data
+            persistentVolumeClaim:
+              claimName: musicgrabber-data
+          - name: media
+            persistentVolumeClaim:
+              claimName: media
+          - name: shm
+            emptyDir:
+              medium: Memory
+              sizeLimit: 2Gi
+        service: 8080
+        ingress:
+          domain: musicgrabber.egghead.infrao.top
+        pvc:
+          - name: musicgrabber-data
+            localstorage: true
+            backup: true
