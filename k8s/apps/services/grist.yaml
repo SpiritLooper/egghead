@@ -17,7 +17,7 @@ spec:
   values:
     apps:
       - name: grist
-        image: gristlabs/grist:1.7.22
+        image: gristlabs/grist:1.7.23
         deploymentSpec:
           strategy:
             type: Recreate
