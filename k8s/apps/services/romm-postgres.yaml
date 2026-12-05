@@ -27,8 +27,10 @@ spec:
       - name: postgres-upgrade
         image: ghcr.io/mreiche/pgautoupgrade:14-19.debian13.7
         securityContext:
-          runAsUser: 999  # Pass your UID here
+          runAsUser: 0  # Pass your UID here
         env:
+          - name: PGUID
+            value: "999"
           - name: PGDATA
             value: /var/lib/postgresql/18/docker
           - name: PGDATA_NEW
