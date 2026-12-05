@@ -28,7 +28,6 @@ spec:
         image: ghcr.io/mreiche/pgautoupgrade:14-19.alpine3.24
         securityContext:
           runAsUser: 999  # Pass your UID here
-          fsGroup: 999  # Pass your UID here
         env:
           - name: PGDATA
             value: /var/lib/postgresql/18/docker
