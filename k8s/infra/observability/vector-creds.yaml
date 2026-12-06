@@ -9,16 +9,56 @@ metadata:
   namespace: victoriametrics
 sops:
   age:
-    - recipient: age1hqtagr9n8pg56xdzdp53ux5rucge4cpe9sh9t55zst6ruque4ftsw6papx
-      enc: |
+    - enc: |
         -----BEGIN AGE ENCRYPTED FILE-----
-        YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBWOW9OYSt5cFlRSy9QbG5h
-        QlFZV1FZRmhpK3VIR3NDczg3NzBvejVhU3ljCmh1RXp1NUlmMUhpVXBjVUdXS3FX
-        a2VhdG9XRFl2blRvYlhwVjR5T3R6RDgKLS0tIGlTUWwzT0JQelNFK0FIb3RpYUJP
-        K21uODlxc2JiMzdVdVdXdDBEdWRYdGMKBOnQdl2cIDyonLlgBuXv3W+qpyE7Gz95
-        TChXmiyG5/7OjE+YOh6oPMUPFRZ8p2uPe2Qrmcr0p4pnSbajnNgOpg==
+        YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IG1sa2VtNzY4eDI1NTE5IFFnWFJXVTBN
+        SXMwVkNiOTlYMCtZMkJRQklwSzNJSG10eTBpYURka0xvUXErQVRpdDhZd3VoTDY5
+        LzJFZ0RPaE5TbFZBTm9Zb3ZlSWRvNEU0RnQ4ZDJSYlV5UitseDAwY054cS9HY0hT
+        OG9kcG1GOEdxVVpmNlQ2R3J3dThyR1Fma1IwMS9JOHJtNjBwQ3NXMkhrN1VJUkFn
+        eXFRbXYwY2tIeWtjWEdneU1oVHJ5Qk5rYzViVFltUG9jb3A2ZSs1WnM0alJIUFJX
+        c0lESFZ4Yng0ZThxYlVUaHRkbk5RODlxdmJiRnE3SExxVTZZUTd5bzk1SXozRmho
+        NjM1Vm5lNzljeUord1FxallCMC9PZ01rb0dwYWRjVGJhUzFuallXSk9LVGpxZmR3
+        TXdHOUx1cC9JYjRsY0pCRy9Zb00zTy81TVdwSGppSmE5WFpyRTdoR0JZQkRnWGhp
+        d2IzeHFCbzYyMEFyZTBZYXc3U0lrdURrWXQ4aTE3eEdYdVVleFdSL2F0Z2cya0oy
+        Y0lWaWZVRk1wT01wdlVPeTk5YzRiaWZldGVyVVdhNU5rczJ5bW9KTHllWEk2K2Jl
+        N09pNlNFUXhaUlBPU2FHOWM5anpnQXVvMVB6NFk0V3M4MVFNOHA2L3F0aWZEdjQ5
+        VUV6WFliSFZ4UXJpUEs1NXlyM0ppc0RIWWxJSG53OXYvb3Y1aTVDUk8vc1hyc2lG
+        K2pWVjVCZ0Eyb0NZbWNBU2hPS1FoSi9mWGVMYXRnNVl4cENHR09lTnB4Zk1yRlNk
+        TXRFaHRTNGNzSERqandBOVF1c3lSSUhHMHhFYk5mU3VPcjE2TkliVFZjSS82Z0Zi
+        Y0ZGUkZyRWs3amNFcUFDVUF5cWM5Smw0a2JSUlVjRmJxSVFzbFNPbE9XTkY5MGEv
+        Y3g5UHZDbkhsVG5VdFQxd1ZZaWtQNzZXVk0rZXFSNjQyNU80aCtDcFRKV21lRExt
+        b1FaaUxrSTVzbjZDWWIvVERJalhaRWtoNHdyajV2QWhXbVNUVEdvUXRrMjU5WmxU
+        dWNocWorWStkc2JmYnM3YktwWVlnVFlLNkU4c3NHcGRkcUd6emJ5UHNiU2xOQjZ0
+        YzZEdWFQbDFTNkx5WEw5WVhoYitnR08xVWZTTWpaMS9ET0ExakRlTEdOTDRaV0JM
+        WStZb2hkK0E2cWV5amM5NWhIQldHMnlYV04zOXhsQjNJYzVuaFdPRzRvaThRTUxG
+        cVZ6RUcyRExWQ0lvbXkwV1pFbi9JMXZRT2U5VU8zNi95OTQzVm9DVEU2cUQ0OHR2
+        eWkrTFRuRkc0RHdPN2x5SVR2eEdHK3pGN2EvQTkrcXMzaGwraytIY1paTWtUczBu
+        akQ1QS9wdTdadG1EelYxZnFaZFo5TVNHVHZvL2IxTmtsaE8rUEYzd2ozUTZwTXl2
+        VllGOVRvTm5Sb2MyYk5zVmRzR2x4ZkxHVVQwdjVsVzZNRkRqdU1GTFpOZStoSS9L
+        eTJGdUVlY2tncGlOY05JVHFlRjN3bGt5ck1STFY0MVZjQmhJRnZWY1l1eDhyeGlM
+        TmlLQUlJcHVQUFMvRm1QMWdCb2dzbGNWcS85ajRqT3NveFFoaGQybTc2ek1WRStz
+        Z2g5eU84QmltZmdlSG4vOG15Y2t1VkxtdWEweCtnTTkzdDJMYjNKczBmTmprL2I1
+        Y1NyY25MY3pNbC9QRTRPRDZDb1dpV0xrWThkK2cycmxkY1U0NUY1d3VjemZCaXFN
+        eG1YcmNabmlXeUxkM0tHMkR5OG9rclh6RElKbm5TU1ZvSndSMmZpa1lZRjNoY0N4
+        NHFmSTJBWGd2US8vWnBLa2d2RFBzSTJtbGVWQjN0aDAyeS9kQlNadHROYzRoamNV
+        S0xtVHVMcGcxMkU3dWw2VC9zQnRyNFpQaE9hU0RXVytocjdKNFVtWjJmZFhjQkxQ
+        OGQwNS9BSXZSNEsydmNWOUdSN0luanJqeDZQOStJVHEySlA1RFlRK0U3YzJBQQpv
+        NjZGNUwxZEpHbzRScjlUOGJzNlN4SUFBZXpGekIzUFFEQVAvdnhUUzI4Ci0tLSBN
+        ZGFibkRId251dzI4U0R5cUk2RXE3cktmV0lPZFlVaktETkd3cjg5TXJvCtoncRs+
+        NkXPtIrCJII/ZyiHBYJFrULrmZIACSgMFi3TS5FlXts0hhsbUCZWJpnjEmoRKdAX
+        USLnm/5/axIsM5U=
         -----END AGE ENCRYPTED FILE-----
+      recipient: age1pq1uldju4xfh4cr0zee82wfnzvht3v2w49h4ve9ymn0afgttjmp76nyayhkpn4kjnfsavtkx7ty0k2rhw4u3vr90q5xsptz5455j246g7csg892wakccdz2s6fzj5rrc5wx39zyzs447xrg33r84ptg2ga33w8ccuttwa6tw2nl9s6up6xsdkacs4du7gw8e4djget3rp52n7q5wv72m9h9jqygscs5tnekfzppg66hrt8y4ate7zepgs95en88jk2u7f06uqa2w4ypq0z53c6hjxplv636l7gg2kp5e776eanjs49xq5zr6jdp8pfz80h40phlgejmkzsfeu44lj3v429z04hpvq953jdtw8ydv532kwve42j3xv325gfd5vxxttfgaccqxfyzs6qtxch05kgsmkcmq64pwegdeqpcxrqsf5uhqc6kyq0rwae65n7mv2mmvyt7r0xgy6wc2p8uy4av6wf35evsqx4f7ur8s0npjkdrxday87arzjg3wfcyjvp7987nlnxyc7a67a2c6uup2lfakqem8sglmg2zgl5myh2pvnupxlqd6wvtplyjcndmjyjc9che3jmgugvtcf4up3qkr29uv24rze285v2t95d0ge4n379cj5nes7h3ey3kfs33ary459fptdcmcjx6nddz9y2u97skt343qc5jywdsezpws9ex60akkfhmeath2kx6fy9k93t36weg3kp8nf0n2eu4ga6jmj5lf7v5edetr5cudynntdl4xxzg3h5rmafqvkwm8dsm5y5vnj40mn38hhlpjt7djva2d09jh7pvdhdy4kuzwhc6ywlwu9fhqk2j72w2q78kx9dgwld0kyww4yy5rh58f92mkpc62x53gsvt4e5r5gmrfykscvplps86t2gu972suwkqge9rva4vxqefq8q2v3kgyj5jmts4xx2ns9esldtgc545qhzyuwvpg4cg556ltj5cuse4sjg293ckrs34yztdu2hzum96quszped42lhafzh9g7p42k29lhur43v5cms74z45v4zuyprsklmm7lmuncw0g6ldx5yjn9tszn54ws7mk5xm3q585a39avxxcy9c3jfzr04tw3fzzlptcarah3zkak49n59jfva35jnnqcer2carjj66tdszcjxluxqtxcrpfucqe3uph4ehjtnqcumrh3m5y3eyz99keqztg0zmvffujfsmhyy903h6g8pfxm5ls4s5rds49fakyj64czeeq337wpc486eyq7k97sufea8gkvcytsy2uf59p05pvj49waycypsj4qgz8gsmjxt8792rzqc0nj55f0q73yvpns5scmfxj5p3qtszkhranyfac8gqweez5jzjx0ch7l922kce3tdz8u36hsh0ksneaxnnj2yfmetgqw2en6awv4re4yh8g99p2j2yxmepxrryrx496spaf5x00wytmh0n53zey522c6qr85u0frezcrm8t84qeqadjdetfdmw0zenm5pmg52zr0ks4j5tjka954u5g9ffdju4g2mhgzg736pa5l24wdc22wdw99kwf2kmfyrxr0ky9n8jws68tvahqg5adv3f34zj9u249w9z3jqg77mxy4sptxscjmumpg5ghya4yvq4wwahgusmex3qpgh8y8wd9f9va2uk7pdpeshye3n4gf3ydgmrca9ae7y29cw6w3dzxngfckewq2p9l03zradn8tjaf3wz7ve7gwsusswtlmeyfn0w27sjd3ae9ar6zseevgnh3usxvamgcxk085zxygs8c0zjhue9hnsqw3eny5s9mpfyamtyq88fvzmtxed5y8y727zht3duy9st2f5wangp7y4v4kx0yul5n02jmq0z8ctn7hqepjhyq83c79fgjkcsghchvdutu37vzmr9fkp58df4vtd0ugz5t5t6500r
+    - enc: |
+        -----BEGIN AGE ENCRYPTED FILE-----
+        YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBwbWorNU11Qnl3WHpqZHpr
+        KzJSOFUreVd0OFJZc1F6YnBJVDdQeEhmL2tNCkRYeWErbGlXaWlhc2xCUm1RdGpz
+        Q2UxRWJxYmtBYjBud2hEbVZKb1A1MWMKLS0tIGtlc2k2dlREU2d6RWdobEtCdW96
+        L3UyeCt6VThMTW51a3o1VGFOSCtlSnMKoHyCOm263HbktoFyk/8+nUZarkQtWdsk
+        sD5sUjvqfz5KUYfULXgJxLagqhw+tLg3FV1C2XWRiaJAbq2dE7NsRg==
+        -----END AGE ENCRYPTED FILE-----
+      recipient: age1hqtagr9n8pg56xdzdp53ux5rucge4cpe9sh9t55zst6ruque4ftsw6papx
+  encrypted_regex: (token|email|^data$|^stringData$|webhook$|creds$)
   lastmodified: "2026-04-14T20:14:06Z"
   mac: ENC[AES256_GCM,data:s3Abl2yOy7zv0reX0qP3pNmcKL96POg82wg622Nh7XLXawfhY6gUmJneEKjbm2dbi430x/ImmuSXcVuijPWCIXJrPLRbHYzxWiT1iUu43HoTVv0a3E8ouPzzlJZ97WHJdadt8h5CjT7ICd8YedWWfa5Jv1D5FkG888uTavd36Fg=,iv:kIZ4EezvRTCvpPG+y4NZZJOiRLxiJZMnsoraKT1mmO8=,tag:kiMq+rvIQ4goKEU3JjYElQ==,type:str]
-  encrypted_regex: (token|email|^data$|^stringData$|webhook$|creds$)
   version: 3.12.2
