@@ -18,7 +18,7 @@ spec:
             env:
               # --- Restic / Garage Configuration ---
               - name: RESTIC_REPOSITORY
-                value: "s3:https://ohara.infrao.top:3900/skypiea-backup"
+                value: "s3:https://ohara.infrao.top:3900/restic-skypiea"
               - name: AWS_ACCESS_KEY_ID
                 valueFrom:
                   secretKeyRef:
