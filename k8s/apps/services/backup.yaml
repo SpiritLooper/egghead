@@ -17,7 +17,7 @@ spec:
       key: restic-password
     s3:
       endpoint: https://ohara.infrao.top:3900
-      bucket: services-backup/services/
+      bucket: restic-service
       accessKeyIDSecretRef:
         name: garage-creds
         key: ACCESS_KEY_ID
