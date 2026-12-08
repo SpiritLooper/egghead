@@ -21,7 +21,7 @@ spec:
         service: 6379
       - name: sure-web
         excludeShipLogs: true
-        image: ghcr.io/we-promise/sure:0.7.6
+        image: ghcr.io/we-promise/sure:0.7.7
         containerSpec:
           readinessProbe:
             httpGet:
@@ -82,7 +82,7 @@ spec:
 
       - name: sure-worker
         excludeShipLogs: true
-        image: ghcr.io/we-promise/sure:0.7.6
+        image: ghcr.io/we-promise/sure:0.7.7
         containerSpec:
           command: [ bundle, exec, sidekiq, -C, config/sidekiq.yml ]
         volumeMounts:
