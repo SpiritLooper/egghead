@@ -17,7 +17,7 @@ spec:
   values:
     apps:
       - name: homer
-        image: b4bz/homer:v26.11.4
+        image: b4bz/homer:v26.12.1
         excludeShipLogs: true
         podSpec:
           initContainers:
