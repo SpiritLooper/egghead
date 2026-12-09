@@ -27,7 +27,7 @@ spec:
       enabled: true
       image:
         repository: victoriametrics/victoria-metrics
-        tag: "v1.157.0"
+        tag: "v1.158.0"
       persistentVolume:
         enabled: true
         annotations:
