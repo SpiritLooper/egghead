@@ -55,9 +55,9 @@ spec:
             valueFrom:
               fieldRef:
                 fieldPath: spec.nodeName
-            volumeMounts:
-              - name: pod-meta
-                mountPath: /meta
+        volumeMounts:
+          - name: pod-meta
+            mountPath: /meta
     extraVolumes:
       - name: pod-meta
         emptyDir: {}
