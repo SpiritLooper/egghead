@@ -46,28 +46,31 @@ spec:
     envFrom:
       - secretRef:
           name: vector-creds
-    extraVolumes:
-      - name: podinfo
-        downwardAPI:
-          items:
-            - path: "nodename"
+    initContainers:
+      - name: node-meta
+        image: busybox
+        command: ["sh", "-c", "echo -n \"${NODE_NAME}\" > /meta/nodename"]
+        env:
+          - name: NODE_NAME
+            valueFrom:
               fieldRef:
                 fieldPath: spec.nodeName
+            volumeMounts:
+              - name: pod-meta
+                mountPath: /meta
+    extraVolumes:
+      - name: pod-meta
+        emptyDir: {}
     extraVolumeMounts:
-      - name: podinfo
+      - name: pod-meta
         mountPath: /var/podinfo
         readOnly: true
-    command: [ "/bin/sh", "-c" ]
-    args: 
-      - |-
-        export K8S_TOKEN="$(cat /var/run/secrets/kubernetes.io/serviceaccount/token)"
-        exec vector --config-dir /etc/vector/
     customConfig:
       data_dir: /vector-data-dir
       api:
         enabled: true
         address: 0.0.0.0:8686
-      secrets:
+      secret:
         k8s-sa:
           type: directory
           path: /var/run/secrets/kubernetes.io/serviceaccount
