@@ -509,15 +509,15 @@ spec:
     env:
       - name: TZ
         value: Europe/Paris
-    envFrom:
-      - secretRef:
-          name: vector-creds
     extraVolumes:
       - name: geoip-db
         emptyDir: {}
       - name: nats-seed
         secret:
-          secretName: vector-nats-creds
+          secretName: vector-creds
+          items:
+            - key: VECTOR_NATS_SEED
+              path: VECTOR_NATS_SEED
     extraVolumeMounts:
       - name: geoip-db
         mountPath: /geoip
