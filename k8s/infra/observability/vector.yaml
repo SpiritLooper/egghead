@@ -106,7 +106,6 @@ spec:
             ca_file: /run/secrets/kubernetes.io/serviceaccount/ca.crt
         egghead_k8up:
           type: prometheus_scrape
-          address: 0.0.0.0:9091
           endpoints:
             - http://prometheus-pushgateway.victoriametrics:9091/metrics
           scrape_interval_secs: 7200
@@ -508,8 +507,6 @@ spec:
           targetPort: syslog
       externalTrafficPolicy: Cluster
     env:
-      - name: VECTOR_DANGEROUSLY_ALLOW_ENV_VAR_INTERPOLATION
-        value: "true"
       - name: TZ
         value: Europe/Paris
     envFrom:
@@ -518,9 +515,15 @@ spec:
     extraVolumes:
       - name: geoip-db
         emptyDir: {}
+      - name: nats-seed
+        secret:
+          secretName: vector-nats-creds
     extraVolumeMounts:
       - name: geoip-db
         mountPath: /geoip
+      - name: nats-seed
+        mountPath: /etc/vector/secrets
+        readOnly: true
     initContainers:
       - name: geoip-updater
         image: ghcr.io/maxmind/geoipupdate:latest
@@ -552,6 +555,11 @@ spec:
       api:
         enabled: true
         address: 0.0.0.0:8686
+      secret:
+        k8s:
+          type: directory
+          path: /etc/vector/secrets
+          remove_trailing_whitespace: true
       sources:
         routers_metrics_kus:
           type: prometheus_scrape
@@ -575,7 +583,7 @@ spec:
             strategy: nkey
             nkey:
               nkey: UDVHQU3IJW2OAIW4SBQRMRPNKGXB3LNM3AYH3TYSYXQ4HHH2R5B4R6MX
-              seed: "${VECTOR_NATS_SEED}"
+              seed: "SECRET[k8s.VECTOR_NATS_SEED]"
           tls:
             enabled: true
             server_name: logs.skypiea.infrao.top 
@@ -588,7 +596,7 @@ spec:
             strategy: nkey
             nkey:
               nkey: UDVHQU3IJW2OAIW4SBQRMRPNKGXB3LNM3AYH3TYSYXQ4HHH2R5B4R6MX
-              seed: "${VECTOR_NATS_SEED}"
+              seed: "SECRET[k8s.VECTOR_NATS_SEED]"
           tls:
             enabled: true
             server_name: logs.skypiea.infrao.top 
