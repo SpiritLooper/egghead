@@ -41,13 +41,22 @@ spec:
           resources: ["nodes/proxy"]
           verbs: ["get"]
     env:
-      - name: VECTOR_DANGEROUSLY_ALLOW_ENV_VAR_INTERPOLATION
-        value: "true"
       - name: TZ
         value: Europe/Paris
     envFrom:
       - secretRef:
           name: vector-creds
+    extraVolumes:
+      - name: podinfo
+        downwardAPI:
+          items:
+            - path: "nodename"
+              fieldRef:
+                fieldPath: spec.nodeName
+    extraVolumeMounts:
+      - name: podinfo
+        mountPath: /var/podinfo
+        readOnly: true
     command: [ "/bin/sh", "-c" ]
     args: 
       - |-
@@ -58,6 +67,15 @@ spec:
       api:
         enabled: true
         address: 0.0.0.0:8686
+      secrets:
+        k8s-sa:
+          type: directory
+          path: /var/run/secrets/kubernetes.io/serviceaccount
+          remove_trailing_whitespace: true
+        k8s-pod:
+          type: directory
+          path: /var/podinfo
+          remove_trailing_whitespace: true
       sources:
         egghead_host_metrics:
           type: prometheus_scrape
@@ -77,9 +95,9 @@ spec:
           type: prometheus_scrape
           auth:
             strategy: bearer
-            token: "$K8S_TOKEN"
+            token: "SECRET[k8s-sa.token]"
           endpoints:
-            - https://kubernetes.default.svc/api/v1/nodes/$VECTOR_SELF_NODE_NAME/proxy/metrics/cadvisor
+            - https://kubernetes.default.svc/api/v1/nodes/SECRET[k8s-pod.nodename]/proxy/metrics/cadvisor
           scrape_interval_secs: 30
           tls:
             ca_file: /run/secrets/kubernetes.io/serviceaccount/ca.crt
