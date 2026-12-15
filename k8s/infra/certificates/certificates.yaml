@@ -13,6 +13,10 @@ spec:
   issuerRef:
     name: cloudflare
     kind: Issuer
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Always
 ---
 apiVersion: cert-manager.io/v1
 kind: Certificate
@@ -26,6 +30,10 @@ spec:
   issuerRef:
     name: cloudflare
     kind: Issuer
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Always
 ---
 apiVersion: cert-manager.io/v1
 kind: Certificate
@@ -39,3 +47,7 @@ spec:
   issuerRef:
     name: cloudflare
     kind: Issuer
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Always
