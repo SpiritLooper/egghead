@@ -17,7 +17,7 @@ spec:
   values:
     apps:
       - name: pocketid
-        image: ghcr.io/pocket-id/pocket-id:v2.19.3
+        image: ghcr.io/pocket-id/pocket-id:v3.2.0
         deploymentSpec:
           strategy:
             type: Recreate
@@ -32,6 +32,8 @@ spec:
         volumeMounts:
           - mountPath: /app/data
             name: pocketid-data
+          - mountPath: /app/cache
+            name: pocketid-cache
         env:
           - name: APP_URL
             value: https://pocketid.egghead.infrao.top
@@ -52,6 +54,9 @@ spec:
           - name: pocketid-data
             persistentVolumeClaim:
               claimName: pocketid-data
+          - name: pocketid-cache
+            persistentVolumeClaim:
+              claimName: pocketid-cache
         service: 1411
         ingress:
           domain: pocketid.egghead.infrao.top
@@ -59,3 +64,6 @@ spec:
           - name: pocketid-data
             localstorage: true
             backup: true
+          - name: pocketid-cache
+            localstorage: true
+            backup: false
