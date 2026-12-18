@@ -13,8 +13,8 @@ spec:
   values:
     image:
       registry: docker.io
-      repository: tensorchord/vchord-postgres
-      tag: pg18-v1.1.1
+      repository: ghcr.io/immich-app/postgres
+      tag: 19-vectorchord1.5.0-upgrade
 
     customUser:
       name: immich
