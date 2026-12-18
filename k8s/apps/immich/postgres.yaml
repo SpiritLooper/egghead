@@ -16,6 +16,9 @@ spec:
       repository: immich-app/postgres
       tag: 19-vectorchord1.5.0
 
+    config:
+      mountConfigMap: false
+
     customUser:
       name: immich
 
@@ -28,10 +31,6 @@ spec:
       size: 20Gi
       annotations:
         k8up.io/backup: "false"
-    
-    config: 
-      postgresql:
-        shared_preload_libraries: vchord.so
     
     initdb:
       scripts:
