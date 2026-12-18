@@ -56,8 +56,8 @@ spec:
         containers:
           main:
             image:
-              # renovate: depName=ghcr.io/immich-app/immich-server
-              tag: v3.4.2
+              # renovate: depName=ghcr.io/immich-app/immich
+              tag: v4.0.0
             securityContext:
               privileged: true
             env:
