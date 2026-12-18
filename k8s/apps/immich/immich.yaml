@@ -79,13 +79,13 @@ spec:
               DB_USERNAME:
                 valueFrom:
                   secretKeyRef:
-                    name: immich-pg-postgres-custom-user-credentials
-                    key: CUSTOM_USER
+                    name: immich-pg-postgres
+                    key: username
               DB_PASSWORD:
                 valueFrom:
                   secretKeyRef:
-                    name: immich-pg-postgres-custom-user-credentials
-                    key: CUSTOM_PASSWORD
+                    name: immich-pg-postgres
+                    key: postgres-password
               DB_PORT:
                 valueFrom:
                   secretKeyRef:
