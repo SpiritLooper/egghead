@@ -12,8 +12,8 @@ spec:
     namespace: flux-system
   values:
     image:
-      registry: docker.io
-      repository: ghcr.io/immich-app/postgres
+      registry: ghcr.io
+      repository: immich-app/postgres
       tag: 19-vectorchord1.5.0-upgrade
 
     customUser:
