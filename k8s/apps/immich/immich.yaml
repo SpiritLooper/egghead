@@ -46,6 +46,10 @@ metadata:
 spec:
   interval: 10m
   timeout: 5m
+  install:
+    disableSchemaValidation: true
+  upgrade:
+    disableSchemaValidation: true
   chartRef:
     kind: OCIRepository
     name: immich-oci
