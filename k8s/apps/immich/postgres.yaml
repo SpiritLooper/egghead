@@ -28,4 +28,7 @@ spec:
       size: 20Gi
       annotations:
         k8up.io/backup: "false"
-
+    
+    config: 
+      postgresql:
+        shared_preload_libraries: vchord.so
