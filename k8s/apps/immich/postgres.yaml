@@ -14,7 +14,7 @@ spec:
     image:
       registry: ghcr.io
       repository: immich-app/postgres
-      tag: 19-vectorchord1.5.0-upgrade
+      tag: 19-vectorchord1.5.0
 
     customUser:
       name: immich
@@ -32,3 +32,9 @@ spec:
     config: 
       postgresql:
         shared_preload_libraries: vchord.so
+    
+    initdb:
+      scripts:
+        load_extensions.sql: |-
+          CREATE EXTENSION IF NOT EXISTS vchord CASCADE;
+          CREATE EXTENSION IF NOT EXISTS earthdistance CASCADE;
