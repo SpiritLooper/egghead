@@ -34,7 +34,7 @@ spec:
         env:
           - name: PUID
             value: "1000"
-          - name: GUID
+          - name: PGID
             value: "1000"
           - name: TZ
             value: Europe/Paris
@@ -51,7 +51,6 @@ spec:
         ingress:
           domain: torrent.egghead.infrao.top
           oidc:
-            BypassKey: false
             secretRef: deluge-oidc-secret
         pvc:
           - name: deluge-config

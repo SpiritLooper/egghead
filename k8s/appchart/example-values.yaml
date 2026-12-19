@@ -81,8 +81,6 @@ apps:
       corspolicy: https://domain.com
       domain: app.domain.com
       oidc:
-        # Add an header to bypass oidc authentication
-        BypassKey: false
         # Add a specific bypass rule
         # ( Override BypassKey value )
         # see https://traefik-oidc-auth.sevensolutions.cc/docs/getting-started/bypass-authentication-rule

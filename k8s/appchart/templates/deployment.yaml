@@ -207,9 +207,7 @@ metadata:
 spec:
   plugin:
     traefik-oidc-auth:
-      {{- if.ingress.oidc.BypassKey }}
-      BypassAuthenticationRule: "${OIDC_BYPASS_KEY}"
-      {{- else if .ingress.oidc.BypassAuthenticationRule }}
+      {{- if .ingress.oidc.BypassAuthenticationRule }}
       BypassAuthenticationRule: {{ .ingress.oidc.BypassAuthenticationRule }}
       {{- end }}
       CookieNamePrefix: TraefikOidcAuth{{ nospace ( title .name ) }}

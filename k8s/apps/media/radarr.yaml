@@ -40,7 +40,7 @@ spec:
             value: "10.42.0.0/16"
           - name: PUID
             value: "1000"
-          - name: GUID
+          - name: PGID
             value: "1000"
           - name: TZ
             value: Europe/Paris
