@@ -60,7 +60,7 @@ spec:
         containers:
           main:
             image:
-              # renovate: depName=ghcr.io/immich-app/immich
+              # renovate: depName=ghcr.io/immich-app/immich-server
               tag: v4.0.0
             securityContext:
               privileged: true
