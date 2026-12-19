@@ -33,8 +33,6 @@ spec:
           - mountPath: /config
             name: config
         env:
-          - name: ASPNETCORE_FORWARDEDHEADERS_ENABLED
-            value: "true"
           - name: PUID
             value: "1000"
           - name: GUID
