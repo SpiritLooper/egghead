@@ -37,6 +37,17 @@
       ],
       "datasourceTemplate": "docker"
     }
+    {
+      "customType": "regex",
+      "description": "Traefik plugins via inline comments like '# renovate: datasource=github-releases depName=sevensolutions/traefik-oidc-auth'",
+      "managerFilePatterns": [
+        "/k8s/.+\\.ya?ml$/"
+      ],
+      "matchStrings": [
+        "#\\s*renovate:\\s*datasource=(?<datasource>\\S+)\\s+depName=(?<depName>\\S+)\\s*\\n\\s*version:\\s*[\"']?(?<currentValue>v?[0-9][^\\s\"']*)"
+      ],
+      "versioningTemplate": "semver"
+    }
   ],
   "packageRules": [
     {
