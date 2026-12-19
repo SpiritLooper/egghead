@@ -36,7 +36,7 @@
         "#\\s*renovate:\\s*depName=(?<depName>.*?)\\s*\\n\\s*tag:\\s*(?<currentValue>[^\\s]+)"
       ],
       "datasourceTemplate": "docker"
-    }
+    },
     {
       "customType": "regex",
       "description": "Traefik plugins via inline comments like '# renovate: datasource=github-releases depName=sevensolutions/traefik-oidc-auth'",
