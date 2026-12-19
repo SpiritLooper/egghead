@@ -18,6 +18,10 @@ spec:
     apps:
       - name: pocketid
         image: ghcr.io/pocket-id/pocket-id:v3.2.0
+        podSpec:
+          securityContext:
+            fsGroup: 65532
+            fsGroupChangePolicy: OnRootMismatch
         deploymentSpec:
           strategy:
             type: Recreate
@@ -39,10 +43,6 @@ spec:
             value: https://pocketid.egghead.infrao.top
           - name: TRUST_PROXY
             value: "true"
-          - name: PUID
-            value: "1000"
-          - name: GUID
-            value: "100"
           - name: ENCRYPTION_KEY
             valueFrom:
               secretKeyRef:
