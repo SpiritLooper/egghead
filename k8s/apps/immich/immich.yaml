@@ -61,7 +61,7 @@ spec:
           main:
             image:
               # renovate: depName=ghcr.io/immich-app/immich-server
-              tag: v4.0.0
+              tag: v4.0.1
             securityContext:
               privileged: true
             env:
