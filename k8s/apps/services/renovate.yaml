@@ -19,6 +19,7 @@ spec:
               args:
                 - SpiritLooper/egghead
                 - SpiritLooper/skypiea
+                - SpiritLooper/dotfiles
               envFrom:
                 - configMapRef:
                     name: renovate-env
