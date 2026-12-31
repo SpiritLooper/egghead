@@ -29,6 +29,22 @@ spec:
         repository: woodpeckerci/woodpecker-agent
         tag: v3.21.0-alpine
       mapAgentSecret: false
+      livenessProbe:
+        httpGet:
+          path: /healthz
+          port: http
+        timeoutSeconds: 10
+        periodSeconds: 10
+        successThreshold: 1
+        failureThreshold: 3
+      readinessProbe:
+        httpGet:
+          path: /healthz
+          port: http
+        timeoutSeconds: 10
+        periodSeconds: 10
+        successThreshold: 1
+        failureThreshold: 3
       env:
         WOODPECKER_AGENT_SECRET: 
           valueFrom:
@@ -44,6 +60,22 @@ spec:
         registry: docker.io
         repository: woodpeckerci/woodpecker-server
         tag: v3.21.0-alpine
+      livenessProbe:
+        httpGet:
+          path: /healthz
+          port: http
+        timeoutSeconds: 10
+        periodSeconds: 10
+        successThreshold: 1
+        failureThreshold: 3
+      readinessProbe:
+        httpGet:
+          path: /healthz
+          port: http
+        timeoutSeconds: 10
+        periodSeconds: 10
+        successThreshold: 1
+        failureThreshold: 3
       env:
         WOODPECKER_ADMIN:
           valueFrom:
