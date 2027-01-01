@@ -108,9 +108,9 @@ spec:
         publicDashboardsScene: false
       plugins:
         disable_plugins: >-
-          ask_assistant,
           cloudwatch,
           elasticsearch,
+          grafana-assistantonboarding-app,
           grafana-azure-monitor-datasource,
           grafana-pyroscope-datasource,
           grafana-lokiexplore-app,
