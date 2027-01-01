@@ -108,7 +108,7 @@ spec:
         publicDashboardsScene: false
       plugins:
         disable_plugins: >-
-          assistant,
+          ask_assistant,
           cloudwatch,
           elasticsearch,
           grafana-azure-monitor-datasource,
