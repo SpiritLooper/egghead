@@ -91,6 +91,7 @@ spec:
             - http://kube-dns.kube-system:9153/metrics
             - http://node-exporter-prometheus-node-exporter:9100/metrics
             - http://traefik-metrics.ingress:9100/metrics
+            - http://qui.media:9074/metrics
           scrape_interval_secs: 15
         egghead_k3s_logs:
           type: kubernetes_logs
