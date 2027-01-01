@@ -107,6 +107,7 @@ spec:
         disable_plugins: >-
           cloudwatch,
           elasticsearch,
+          grafana-assistant-onboarding-app,
           grafana-azure-monitor-datasource,
           grafana-pyroscope-datasource,
           grafana-lokiexplore-app,
@@ -121,6 +122,8 @@ spec:
           parca,
           tempo,
           zipkin
+      provisioning:
+        allowed_git_urls: forgejo.egghead.infrao.top
       news:
         news_feed_enabled: false
       metrics:
